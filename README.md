@@ -1,6 +1,13 @@
-# Awesome-No-Code-Operational-App-Builder
+![Awesome No-Code Operational App Builders](assets/banner.svg)
 
-## Top No-Code Operational App Builder Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/bagge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚀 Awesome-No-Code-Operational-App-Builder
+
+## 🧩 Top No-Code Operational App Builder Ecosystem
 
 
 
@@ -28,107 +35,61 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📚 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global low-code/no-code application development platform market is estimated at **$26B–$45B in 2026** (growing ~19% YoY). The sector exhibits **hybrid/medium concentration**: it is top-heavy at the enterprise tier—led by bundled tech giants like Microsoft (Power Apps), Salesforce, and ServiceNow—while remaining **moderately fragmented** across the long tail of independent, specialized, and open-source operational app builders.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Power Apps](https://powerapps.microsoft.com/)** | Microsoft's low-code app platform within the Power Platform ecosystem; best for M365/Azure-centric orgs. | **$20/user/mo** (Power Apps Premium, annual) or **$10/active user/app/mo** (Pay-as-you-go) | **30-day free trial** (full platform + Dataverse) + **Free Developer Plan** (3 dev environments, 750 Power Automate runs/mo, non-production only) | **~$3.36T–$3.4T** market cap (~$331.8B FY26 revenue) |
+| **[Palantir Workshop](https://www.palantir.com/)** | Operational app builder natively bound to the Foundry Ontology; fast widget snapping, limited customization. | **~$250,000+/year** (enterprise platform contracts typically $250k–$1M+/yr) | **Free Developer / AIP Sandbox** via Palantir Learn (learning & capability testing only; no free production tier) | **~$430B–$490B** market cap (~$4.48B FY25 revenue) |
+| **[OutSystems](https://www.outsystems.com/)** | Enterprise low-code platform for building and deploying high-performance business applications. | **~$36,300/year** (ODC Base tier starting entry point) | **Free Personal Edition**: 100 internal users, 8 concurrent apps/workflows, 1 GB DB storage, no production environment | **$9.5B** valuation (Series F; >$100M+ ARR) |
+| **[Appian](https://www.appian.com/)** | Enterprise low-code automation platform—process automation, AI, and case management. | **$75/user/mo** (Standard) / enterprise quote-based for production tiers | **Free Community Edition**: unlimited-time personal cloud dev environment for learning, testing, and certification prep (non-production) | **~$3.9B** market cap (~$726.9M FY25 revenue) |
+| **[Retool](https://retool.com/)** | The incumbent internal-tools platform with the deepest component library; battle-tested connectors. | **$10/Standard User/mo** (Team, annual) / **$50/Standard User/mo** (Business, annual) | **Free forever**: up to 5 users, unlimited web/mobile apps, 500 workflow runs/mo, 5 GB storage, ~250 AI credits/mo | **$3.2B** valuation (~$120M ARR) |
+| **[Bubble](https://bubble.io/)** | Full no-code application builder—databases, user auth, workflows, and APIs. | **$29–$32/mo** (Starter Web-only, annual; 175k WUs/mo) or **$59/mo** (Web+Mobile) | **Free forever**: 50,000 Workload Units/mo, 1 app editor, `bubbleapps.io` subdomain only (no custom domain) | **~$1.7B–$2B** est. valuation (~$74M–$87M est. revenue) |
+| **[Mendix](https://www.mendix.com/)** | Low-code application development platform—multi-persona collaboration and cloud deployment. | **$1,090/mo** (Standard, single app) or **$2,725/mo** (Unlimited Apps) | **Free forever**: local dev (Studio Pro) + limited shared Mendix Cloud environment; excludes private marketplaces & enterprise cloud | **$730M** acquisition valuation (€0.6B by Siemens in 2018) |
+| **[Glide](https://www.glideapps.com/)** | No-code app builder from spreadsheets—turns Google Sheets or Glide Tables into mobile and web apps. | **$19–$25/mo** (Explorer: 1 published app, 100 personal users, 250 updates/mo) | **Free forever**: 1 editor, 10 personal users, 25,000 rows (Glide Tables), 0 external updates/mo, cannot publish externally | **~$400M** valuation (~$42M ARR) |
+| **[Softr](https://www.softr.io/)** | No-code portal and web app builder on Airtable and Google Sheets—client portals and internal tools. | **$49/mo** (Basic, annual) | **Free forever**: unlimited apps (`softr.app` domain), 3 builders, 5 app users, 5,000 DB records, 500 workflow actions/mo, 5 AI credits/mo | **~$54M** valuation (~$719K+ est. ARR) |
 
 
-## SaaS/Hosted Platforms
 
+## 🛠️ Open-Source GitHub Projects
 
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub Repo stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+  **Full workspace platform and Airtable alternative you can run yourself**—tables, views, Apps, classic apps, Workflows, Scripts, Dashboards, NocoDocs, Sync, and NocoAI. **Licensing**: since January 2026 under **Sustainable Use License** (fair-code)—source public, free to self-host and modify; commercial resale has rules. **Enterprise-grade access control**: record-level security across nested team hierarchy. **Best for**: teams moving off Airtable wanting apps to come with them, or outgrowing spreadsheets while keeping data on their own infrastructure.
 
-- **[Palantir Workshop](https://www.palantir.com/)**  
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub Repo stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+  **Strongest open-source Retool alternative for developers wanting full code transparency and free self-hosting**. **Codebase**: entirely on GitHub, Apache 2.0—audit every line. **Git-native**: direct integration with GitHub, GitLab, and Bitbucket for real version control. **Self-hosting**: community edition deploys on your infrastructure at no cost, **unlimited users**. **Connectors**: 25+ databases and any API. **Cons**: **client-side JavaScript only, no built-in server-side runner**. **Cloud**: free up to 5 users; paid plans from **$15/user/month**. **Best for**: engineering teams wanting open-source control and self-hosting for compliance or cost.
 
-  **Operational app builder natively bound to the Foundry Ontology**—Object Types and Link Types, not arbitrary databases . **Strength**: snap pre-made widgets together via variables and get a working operational screen fast . **Customization ceiling**: a Foundry developer noted "The Workshop application could be improved because it is not very customizable" . A retail engineer recalled widgets they wanted to modify being refused as a "design decision" . **Workaround**: move to **Slate** (Palantir's code-based builder) when you need behavior outside preset widgets . **Best for**: Foundry customers building operational screens on top of the Ontology—accepting the widget set as designed.
+- **[ToolJet](https://github.com/ToolJet/ToolJet)** [![GitHub Repo stars](https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white)](https://github.com/ToolJet/ToolJet/stargazers)  
+  **Best open-source Retool alternative for AI-native building with per-builder-only pricing**. **License**: AGPL-3.0. **Pricing model**: bills **per builder with no charge for end users**—costs stay predictable as adoption grows. **AI-native**: AI agent layer treats agentic workflows as first-class capability; **MCP support** for Claude Code, Codex, and Cursor. **Deployment**: air-gapped deployment supported for regulated teams. **Cloud**: paid plans start at **$99/builder monthly**. **Best for**: teams wanting an AI-native open-source option with Python and JS logic.
 
+- **[Directus](https://github.com/directus/directus)** [![GitHub Repo stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+  **Open data platform & headless CMS** that wraps any SQL database with an instant REST/GraphQL API and a no-code Data Studio for internal apps, dashboards, and workflows. **Best for**: teams wanting a clean no-code admin/operational UI directly on top of existing SQL databases.
 
+- **[Refine](https://github.com/refinedev/refine)** [![GitHub Repo stars](https://img.shields.io/github/stars/refinedev/refine?style=social&color=white)](https://github.com/refinedev/refine/stargazers)  
+  **React-based meta-framework for building internal tools, admin panels, and CRUD apps** with headless architecture and out-of-the-box connectors (REST, GraphQL, Supabase, Airtable). **Best for**: engineering teams who want code-first flexibility with rapid internal-tool scaffolding.
 
-- **[Retool](https://retool.com/)**  
+- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub Repo stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+  **Speed-to-CRUD with an integrated database and automation**. **Differentiator**: **built-in database** plus external connections—SQL, NoSQL, REST APIs. **Capabilities**: auto-CRUD generation, workflow automation, app builder with responsive components. **Self-hosted or cloud**: free and open-source to self-host; cloud from **$50/creator/month** with **unlimited end users**. **Best for**: teams where speed-to-CRUD matters and you want unlimited end users without per-seat math.
 
-  **The incumbent internal-tools platform**—deepest component library in the category: tables, forms, charts, file uploads, query builders, mobile, workflows . **Connectors**: battle-tested Postgres, Snowflake, MongoDB, REST . **Pricing (2026)**: Free up to 5 users with caps; Team **$10/Standard User/month** (annual); Business **$50/Standard User/month** (annual); Enterprise custom. End users bundled in packs . **Cost scaling hurts**: 20 builders on Business = **$12k/year**; 50 = **$30k/year**; 100 = **$60k/year** . **Vendor lock-in**: apps are not portable—leaving means rebuilding . **Best for**: teams under 20 builders shipping a new internal tool every week or two, without an in-house React team .
+- **[Windmill](https://github.com/windmill-labs/windmill)** [![GitHub Repo stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+  **Open-source developer platform for internal tools, workflows, and AI agents**—turn Python, TypeScript, Go, Bash, and SQL scripts into auto-generated UIs and scheduled/event-driven workflows. **Best for**: engineering and ops teams wanting code-first internal apps with instant UI generation.
 
-
-
-- **[Microsoft Power Apps](https://powerapps.microsoft.com/)**  
-
-  **Microsoft's low-code app platform** within the Power Platform ecosystem. **Best for**: Microsoft 365/Azure-centric organizations wanting apps integrated with SharePoint, Teams, and Dataverse.
-
-
-
-- **[Bubble](https://bubble.io/)**  
-
-  **Full no-code application builder**—databases, user auth, workflows, and APIs. **Best for**: founders and teams building web apps and portals without engineering resources.
-
-
-
-- **[Glide](https://www.glideapps.com/)**  
-
-  **No-code app builder from spreadsheets**—turns Google Sheets or Glide Tables into mobile and web apps. **Best for**: internal tools and simple customer-facing apps built from existing spreadsheet data.
-
-
-
-- **[Softr](https://www.softr.io/)**  
-
-  **No-code portal and web app builder** on Airtable and Google Sheets—client portals, internal tools, membership sites. **Best for**: businesses wanting portals and client-facing apps without code.
-
-
-
-- **[Appian](https://www.appian.com/)**  
-
-  **Enterprise low-code automation platform**—process automation, AI, and case management. **Best for**: large enterprises needing governed process automation with low-code tooling.
-
-
-
-- **[OutSystems](https://www.outsystems.com/)**  
-
-  **Enterprise low-code platform** for building and deploying business applications. **Best for**: enterprises needing high-performance applications with low-code development.
-
-
-
-- **[Mendix](https://www.mendix.com/)**  
-
-  **Low-code application development platform**—multi-persona collaboration, cloud deployment. **Best for**: enterprises wanting low-code with strong governance and multi-developer workflows.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Appsmith](https://github.com/appsmithorg/appsmith)**  
-
-  **Strongest open-source Retool alternative for developers wanting full code transparency and free self-hosting** . **Codebase**: entirely on GitHub with **38K+ stars**, Apache 2.0—audit every line . **Git-native**: direct integration with GitHub, GitLab, and Bitbucket for real version control . **Self-hosting**: community edition deploys on your infrastructure at no cost, **unlimited users** . **Connectors**: 25+ databases and any API . **Cons**: **client-side JavaScript only, no built-in server-side runner**—non-engineers struggle since everything routes through JavaScript . **Cloud**: free up to 5 users; paid plans from **$15/user/month** . **Best for**: engineering teams wanting open-source control and self-hosting for compliance or cost .
-
-
-
-- **[ToolJet](https://github.com/ToolJet/ToolJet)**  
-
-  **Best open-source Retool alternative for AI-native building with per-builder-only pricing** . **Scale**: **41K+ GitHub stars**, AGPL-3.0 . **Pricing model**: bills **per builder with no charge for end users**—costs stay predictable as adoption grows . **AI-native**: AI agent layer treats agentic workflows as first-class capability; **MCP support** for Claude Code, Codex, and Cursor . **Deployment**: air-gapped deployment supported for regulated teams . **Cons**: fewer templates than Retool out of the box; newer than Appsmith with a smaller community . **Cloud**: paid plans start at **$99/builder monthly** . **Best for**: teams wanting the most actively developed AI-native open-source option, with Python and JS logic .
-
-
-
-- **[Budibase](https://github.com/Budibase/budibase)**  
-
-  **Speed-to-CRUD with an integrated database and automation** . **Differentiator**: **built-in database** plus external connections—SQL, NoSQL, REST APIs . **Capabilities**: auto-CRUD generation, workflow automation, app builder with responsive components . **Health**: **72/100 Healthy**—20 active maintainers with merge rights, contributors across 177 companies, median response 5 days . **Self-hosted or cloud**: free and open-source to self-host; cloud from **$50/creator/month** with **unlimited end users** . **Cons**: component library depth trails Retool for complex admin grids . **Best for**: teams where speed-to-CRUD matters more than depth and you want unlimited end users without per-seat math .
-
-
-
-- **[Baserow](https://github.com/bramw/baserow)**  
-
-  **Open-source no-code database and application builder**—a self-hostable Airtable alternative with stronger AI and governance controls . **Modules**: **Database Builder** (relational database with spreadsheet simplicity, 30+ field types), **Application Builder** (custom apps, portals, dashboards), **Baserow AI** (build databases/forms/views in plain language) . **Governance**: role-based permissions, audit logs, snapshots/backups, SSO; supports SOC 2, GDPR, HIPAA-ready deployments, data residency through self-hosting . **Developer-friendly**: REST API, real-time webhooks, plugin ecosystem, full self-hosting . **Best for**: teams wanting an open-source Airtable alternative with database management, APIs, automation, and self-hosting .
-
-
-
-- **[NocoDB](https://github.com/nocodb/nocodb)**  
-
-  **Full workspace platform and Airtable alternative you can run yourself**—tables, views, Apps, classic apps, Workflows, Scripts, Dashboards, NocoDocs, Sync, and NocoAI . **Licensing**: since January 2026 under **Sustainable Use License** (fair-code)—source public, free to self-host and modify; commercial resale has rules . **Enterprise-grade access control**: record-level security across nested team hierarchy . **Best for**: teams moving off Airtable wanting apps to come with them, or outgrowing spreadsheets while keeping data on their own infrastructure .
+- **[Baserow](https://github.com/bramw/baserow)** [![GitHub Repo stars](https://img.shields.io/github/stars/bramw/baserow?style=social&color=white)](https://github.com/bramw/baserow/stargazers)  
+  **Open-source no-code database and application builder**—a self-hostable Airtable alternative with stronger AI and governance controls. **Modules**: **Database Builder**, **Application Builder** (custom apps, portals, dashboards), **Baserow AI**. **Governance**: role-based permissions, audit logs, snapshots/backups, SSO. **Best for**: teams wanting an open-source Airtable alternative with database management, APIs, automation, and self-hosting.
 
 
 
@@ -184,10 +145,18 @@ Star the repo if you find it useful!
 
 
 
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-No-Code-Operational-App-Builder&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-No-Code-Operational-App-Builder&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-No-Code-Operational-App-Builder&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-No-Code-Operational-App-Builder&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list! If you found it helpful, please consider **starring ⭐**, **forking 🍴**, and **sharing 📢** this repository with others.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
 ---
 
-
-
 **Made for operations leaders, platform engineers, and developers evaluating no-code operational app builder infrastructure.**  
-
 Let's make app builder choices more open, trade-off-aware, and honestly scoped.
